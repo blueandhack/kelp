@@ -6,6 +6,8 @@
 
 A React starter with sign-up, login and sessions, built with Vite, Ant Design and Apollo Client. It is the web client for [Tofu](https://github.com/blueandhack/tofu).
 
+Coding agents: start with [AGENTS.md](AGENTS.md).
+
 ## Getting started
 
 You need Node 24.15 or later. Start Tofu first, then:
